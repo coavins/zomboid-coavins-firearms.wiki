@@ -35,7 +35,7 @@ These models are currently in the game and can be used when adding support for a
 
 To improve realism and accuracy, a new model sometimes needs to be created in order to better represent a firearm.
 
-For example, most pistols are currently matched to GenericPistol which means they all share the same slides and barrels. To improve accuracy and realism, you could create a model called BerettaM9 which matches only to the Beretta M9 and nothing else. This model might reuse existing generic pistol parts (like PistolSlide) or it might use new exclusive parts (e.g. BerettaM9Slide). Ideally, every firearm would be perfectly simulated with its own unique model, but we will have to settle for "close enough."
+Most pistols are currently matched to GenericPistol which means they all share the same slides and barrels. A custom Glock 17 item can use the same slide and barrel as the M9 because it's close enough, but sometimes a new model is needed because a gun is too different. The TEC-9 for example is probably different enough that it should use its own model with some of its own parts. This means planning a new model that describes a realistic breakdown of the TEC-9, and creating new items that are used by the model.
 
 ## Adding support for firearms
 
