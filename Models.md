@@ -37,6 +37,8 @@ To improve realism and accuracy, a new model sometimes needs to be created in or
 
 Most pistols are currently matched to GenericPistol which means they all share the same slides and barrels. A custom Glock 17 item can use the same slide and barrel as the M9 because it's close enough, but sometimes a new model is needed because a gun is too different. The TEC-9 for example is probably different enough that it should use its own model with some of its own parts. This means planning a new model that describes a realistic breakdown of the TEC-9, and creating new items that are used by the model.
 
+Keep in mind that every unique part that a gun has to use makes it more difficult to repair. If a gun uses common parts, it is easier to repair.
+
 ## Adding support for firearms
 
 To add support for a firearm, just match it to a model as seen in `CoavinsInclude.lua`. If there is no suitable model already, you need to make one.
