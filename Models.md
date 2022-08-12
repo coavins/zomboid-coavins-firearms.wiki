@@ -45,6 +45,8 @@ To add support for a firearm, use this line of code:
 
 `CoavinsFirearms.Include('Base.Bush_XM15', 'M16Rifle')`
 
-The first param is your item type, the second is the name of the model you want to use for your gun. If you do this, your gun will be able to be disassembled and will return the parts specified in the model you chose, and those parts will be required in order to assemble the gun again.
+The first param is your item type, the second is the name of the model you want to use for your gun.
+
+If you do this, your gun will be able to be disassembled and will return the parts specified in the model you chose, and those parts will be required in order to assemble the gun again.
 
 You will want to do this in a separate mod within your workshop item so you don't have to add this mod as a dependency to your entire mod.
