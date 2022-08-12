@@ -1,9 +1,5 @@
 A model describes a set of parts and how they fit together. Firearms can be matched to models that accurately describe their internal parts. The mod will only recognize firearms that have been matched to a model.
 
-Use this line of code to match a firearm to a model and enable disassembly:
-
-`CoavinsFirearms.Include('Base.Bush_XM15', 'M16Rifle')`
-
 ## Models
 
 These models are currently in the game and can be used when adding support for a new firearm. Just match the gun to the model that best represents how it's made. If there is no suitable model, you will have to make a new one (see below).
@@ -45,4 +41,10 @@ Keep in mind that every unique part that a gun has to use makes it more difficul
 
 ## Adding support for firearms
 
-To add support for a firearm, just match it to a model as seen in `CoavinsInclude.lua`. If there is no suitable model already, you need to make one.
+To add support for a firearm, use this line of code: 
+
+`CoavinsFirearms.Include('Base.Bush_XM15', 'M16Rifle')`
+
+The first param is your item type, the second is the name of the model you want to use for your gun.
+
+You will want to do this in a separate mod within your workshop item so you don't have to add this mod as a dependency to your entire mod.
