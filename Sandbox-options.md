@@ -1,14 +1,14 @@
-# Section: Loot Rarity
+# Loot Rarity
 
-## Option: Rarity of gun parts found in the world
+## Rarity of gun parts found in the world
 
 Determines rarity of gun part spawns in the world.
 
 Please note that this option is found under the default "Loot Rarity" section of the sandbox options.
 
-# Section: Coavins Firearm Repair
+# Coavins Firearm Repair
 
-## Option: Condition loss rate
+## Condition loss rate
 
 Determines rate of condition loss in parts as gun is fired:
 
